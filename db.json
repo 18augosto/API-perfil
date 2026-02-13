@@ -1,0 +1,16 @@
+{
+  "perfis": [
+    {
+      "id": 1,
+      "nome": "Davi Augusto",
+      "idade": 17,
+      "rua": "Mother Road",
+      "bairro": "Jardim jacu",
+      "cep": "83648-000",
+      "escolaridade": "Cursando Ensino Médio",
+      "escola": "Colegio Estadual Otalipio Pereira de Andrade (CEOPA)",
+      "curso": "Análise e Desenvolvimento de Sistemas",
+      "conclusao": "2026-19"
+    }
+  ]
+}
